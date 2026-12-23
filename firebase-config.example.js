@@ -8,7 +8,7 @@ export const firebaseConfig = {
 };
 
 export const storeSettings = {
-  storeName: "Freddy Comercial",
+  storeName: "Variedades González",
   currency: "DOP",
   locale: "es-DO",
   whatsappNumber: "18097109442",
