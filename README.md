@@ -1,4 +1,4 @@
-# Freddy Comercial
+# Variedades González
 
 Tienda web estatica estilo marketplace con:
 
